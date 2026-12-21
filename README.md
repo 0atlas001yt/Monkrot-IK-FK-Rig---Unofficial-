@@ -41,3 +41,8 @@ Hope you enjoy this rig! :)
 
 # ~ Preview! ⬇️ ~
 <img width="1573" height="890" alt="Screenshot_1" src="https://github.com/user-attachments/assets/55960438-4447-45ee-bab6-09d65cc3d2b9" />
+
+## Download
+| Link  ⬇️                                                                                          |
+ -----------------------------------------------------------------------------------------------  |
+| https://github.com/0atlas001yt/Monkrot-IK-FK-Rig---Unofficial-/releases/tag/v1.0                |
