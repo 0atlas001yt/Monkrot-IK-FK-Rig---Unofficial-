@@ -1,16 +1,8 @@
 # ! ! ! READ ME ! ! !
 ***`Unofficial IK/FK Monkrot RIG - By 0atlas001yt`***
 
-- The bones ~ Controls (ETC.) -- Was created by [0atlas001yt](https://www.youtube.com/@0atlas001yt).
-- All credit for the original created model goes to the ShiftWorks team.
-- Owners - Kurova & Knox.
-
-=====
-
-- ! This license covers only my rigging, and grans no rights to the model.
-- ! This doesn't mean you still cannot follow these rules below.
 -----------
-# My set rules below.
+# Rules below.
 
 You may use this RIG in video's, stream's, animations, images. (Including monetized)
 Under commercial use licenses from the ShiftWorks team, you are not
@@ -29,10 +21,19 @@ allowed to use this in your own games
 
 =====
 
-***`(From the ShiftWorks Team and my research) - This model may not be sold or re-used in "fangames". Under the U.S. Copyright Act, and or the and the Digital Millennium Copyright Act (DMCA).`***
+## Credits
+- The bones ~ Controls (ETC.) -- Was created by [0atlas001yt](https://www.youtube.com/@0atlas001yt).
+- All credit for the original created model goes to the ShiftWorks team.
+- Owners - Kurova & Knox.
 
-***`(From the ShiftWorks Team and my research) - If this model is used for commercial use - Such as selling or using in your own game, illegally without permission, you may get into legal trouble if not having it taken down when told, you have been warned.`***
+### License
+- ! This license covers only my rigging, and grans no rights to the model.
+- ! This doesn't mean you still cannot follow these rules below.l
 
-====
-# Preview!
-<img width="1573" height="890" alt="Screenshot_1" src="https://github.com/user-attachments/assets/f54d54cb-416c-42d7-9918-694e5a603862" />
+### Legal/Notice.
+
+>(From the ShiftWorks Team and my research) - This model may not be sold or re-used in "fangames". Under the U.S. Copyright Act, and or the and the Digital Millennium Copyright Act (DMCA).
+
+>(From the ShiftWorks Team and my research) - If this model is used for commercial use - Such as selling or using in your own game, illegally without permission, you may get into legal trouble if not having it taken down when told, you have been warned.
+
+Hope you enjoy this rig :)
