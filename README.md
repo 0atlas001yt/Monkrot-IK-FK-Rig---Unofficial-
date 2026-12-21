@@ -7,8 +7,8 @@
 
 =====
 
-This license covers only my rigging, and grans no rights to the model.
-This doesn't mean you still cannot follow these rules below.
+- ! This license covers only my rigging, and grans no rights to the model.
+- ! This doesn't mean you still cannot follow these rules below.
 -----------
 # My set rules below.
 
@@ -29,6 +29,6 @@ allowed to use this in your own games
 
 =====
 
-# (From the ShiftWorks Team and my research) - This model may not be sold or re-used in "fangames". Under the U.S. Copyright Act, and or the and the Digital Millennium Copyright Act (DMCA).
+### (From the ShiftWorks Team and my research) - This model may not be sold or re-used in "fangames". Under the U.S. Copyright Act, and or the and the Digital Millennium Copyright Act (DMCA).
 
-# (From the ShiftWorks Team and my research) - If this model is used for commercial use - Such as selling or using in your own game, illegally without permission, you may get into legal trouble if not having it taken down when told, you have been warned.
+### (From the ShiftWorks Team and my research) - If this model is used for commercial use - Such as selling or using in your own game, illegally without permission, you may get into legal trouble if not having it taken down when told, you have been warned.
