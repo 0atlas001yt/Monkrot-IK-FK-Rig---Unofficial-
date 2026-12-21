@@ -21,15 +21,17 @@ allowed to use this in your own games
 
 =====
 
-## Credits
+# Legal
+
+#### Credits
 - The bones ~ Controls (ETC.) -- Was created by [0atlas001yt](https://www.youtube.com/@0atlas001yt).
 - All credit for the original created model goes to the ShiftWorks team.
 - Owners - Kurova & Knox.
 
-### License
+#### License
 ---- ***Yet to be filled***
 
-### Legal/Notice.
+#### Notice.
 
 >(From the ShiftWorks Team and my research) - This model may not be sold or re-used in "fangames". Under the U.S. Copyright Act, and or the and the Digital Millennium Copyright Act (DMCA).
 
