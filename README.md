@@ -37,4 +37,4 @@ allowed to use this in your own games
 
 >(From the ShiftWorks Team and my research) - If this model is used for commercial use - Such as selling or using in your own game, illegally without permission, you may get into legal trouble if not having it taken down when told, you have been warned.
 
-Hope you enjoy this rig :)
+Hope you enjoy this rig! :)
