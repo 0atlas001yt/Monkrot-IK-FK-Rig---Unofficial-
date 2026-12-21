@@ -38,3 +38,6 @@ allowed to use this in your own games
 >(From the ShiftWorks Team and my research) - If this model is used for commercial use - Such as selling or using in your own game, illegally without permission, you may get into legal trouble if not having it taken down when told, you have been warned.
 
 Hope you enjoy this rig! :)
+
+# ~ Preview! ⬇️ ~
+<img width="1573" height="890" alt="Screenshot_1" src="https://github.com/user-attachments/assets/55960438-4447-45ee-bab6-09d65cc3d2b9" />
