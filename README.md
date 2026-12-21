@@ -27,8 +27,7 @@ allowed to use this in your own games
 - Owners - Kurova & Knox.
 
 ### License
-- ! This license covers only my rigging, and grans no rights to the model.
-- ! This doesn't mean you still cannot follow these rules below.l
+---- ***Yet to be filled***
 
 ### Legal/Notice.
 
