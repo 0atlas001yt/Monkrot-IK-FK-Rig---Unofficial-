@@ -29,7 +29,7 @@ allowed to use this in your own games
 - Owners - Kurova & Knox.
 
 #### License 
----- ***Yet to be filled***
+This project is licensed under the MIT License – see the [LICENSE](https://github.com/0atlas001yt/Monkrot-IK-FK-Rig---Unofficial-/blob/main/LICENSE) file for details.
 
 #### Notice.
 
