@@ -1,9 +1,9 @@
 # ! ! ! READ ME ! ! !
 ***`Unofficial IK/FK Monkrot RIG - By 0atlas001yt`***
 
-~ The bones ~ Controls (ETC.) -- Was created by [0atlas001yt](https://www.youtube.com/@0atlas001yt).
-~ All credit for the original created model goes to the ShiftWorks team.
-~ Owners - Kurova & Knox.
+- The bones ~ Controls (ETC.) -- Was created by [0atlas001yt](https://www.youtube.com/@0atlas001yt).
+- All credit for the original created model goes to the ShiftWorks team.
+- Owners - Kurova & Knox.
 
 =====
 
