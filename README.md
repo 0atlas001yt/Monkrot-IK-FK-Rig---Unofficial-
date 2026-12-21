@@ -14,7 +14,6 @@ allowed to use this in your own games
 - You may not use it for sexualized, hateful, or harassing content.
 - You may not use it for A.I training, A.I creation, or NFT's.
 - You must credit 0atlas001yt and The Shiftworks Team for the model usage.
---- (In any animations made with it.) ^
 
 ### I may revoke your permission of using this model if either of these set rules.
 ### If anymore problems occur past this, I, 0atlas001yt, may have the ShiftWorks team involved.
