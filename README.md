@@ -42,7 +42,7 @@ Hope you enjoy this rig! :)
 <img width="1573" height="890" alt="Screenshot_1" src="https://github.com/user-attachments/assets/55960438-4447-45ee-bab6-09d65cc3d2b9" />
 
 # ~ Tutorial ⬇️ ~
-https://www.youtube.com/watch?v=m8utSty_X3M
+## https://www.youtube.com/watch?v=m8utSty_X3M
 <img width="1920" height="1080" alt="Thumbnail" src="https://github.com/user-attachments/assets/60f885aa-7a62-4344-83b1-6bdb18f76109" />
 
 
