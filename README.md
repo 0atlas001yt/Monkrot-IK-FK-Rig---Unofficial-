@@ -53,3 +53,8 @@ Hope you enjoy this rig! :)
 
 # ~ Thumbnail made from my reworked model! ⬇️ ~
 <img width="1572" height="888" alt="Screenshot_2" src="https://github.com/user-attachments/assets/cbcb0bf0-3b02-4053-a7ed-8a4eda2447f2" />
+
+====
+
+# Donate to $Davinn090 on Cashapp to Support! 💝
+<img width="256" height="256" alt="free-cashapp-icon-svg-download-png-2944743" src="https://github.com/user-attachments/assets/62f2ae2b-c14d-4481-980f-f0eb2ba73082" />
