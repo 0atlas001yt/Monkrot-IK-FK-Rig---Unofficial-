@@ -38,6 +38,11 @@ This project is licensed under the MIT License – see the [LICENSE](https://git
 
 Hope you enjoy this rig! :)
 
+## Download
+| Link  ⬇️                                                                                        |
+ -----------------------------------------------------------------------------------------------  |
+| https://github.com/0atlas001yt/Monkrot-IK-FK-Rig---Unofficial-/releases/tag/v1.0                |
+
 # ~ Preview! ⬇️ ~
 <img width="1573" height="890" alt="Screenshot_1" src="https://github.com/user-attachments/assets/55960438-4447-45ee-bab6-09d65cc3d2b9" />
 
@@ -48,9 +53,3 @@ Hope you enjoy this rig! :)
 
 # ~ Thumbnail made from my reworked model! ⬇️ ~
 <img width="1572" height="888" alt="Screenshot_2" src="https://github.com/user-attachments/assets/cbcb0bf0-3b02-4053-a7ed-8a4eda2447f2" />
-
-
-## Download
-| Link  ⬇️                                                                                          |
- -----------------------------------------------------------------------------------------------  |
-| https://github.com/0atlas001yt/Monkrot-IK-FK-Rig---Unofficial-/releases/tag/v1.0                |
