@@ -28,8 +28,7 @@ allowed to use this in your own games
 - Owners - Kurova & Knox.
 
 #### License 
-This project is licensed under the MIT License – see the [LICENSE](https://github.com/0atlas001yt/Monkrot-IK-FK-Rig---Unofficial-/blob/main/LICENSE) file for details.
-And has been officially approved by the ShiftWorks Team.
+This project is licensed under the MIT License by the ShiftWorks Team – see the [LICENSE](https://github.com/0atlas001yt/Monkrot-IK-FK-Rig---Unofficial-/blob/main/LICENSE) file for details.
 
 #### Notice.
 
