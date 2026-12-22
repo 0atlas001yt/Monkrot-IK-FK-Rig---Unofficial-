@@ -41,6 +41,13 @@ Hope you enjoy this rig! :)
 # ~ Preview! ⬇️ ~
 <img width="1573" height="890" alt="Screenshot_1" src="https://github.com/user-attachments/assets/55960438-4447-45ee-bab6-09d65cc3d2b9" />
 
+# ~ Tutorial ⬇️ ~
+https://www.youtube.com/watch?v=m8utSty_X3M
+
+# ~ Thumbnail made from my reworked model! ⬇️ ~
+<img width="1572" height="888" alt="Screenshot_2" src="https://github.com/user-attachments/assets/cbcb0bf0-3b02-4053-a7ed-8a4eda2447f2" />
+
+
 ## Download
 | Link  ⬇️                                                                                          |
  -----------------------------------------------------------------------------------------------  |
