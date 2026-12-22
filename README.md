@@ -43,6 +43,8 @@ Hope you enjoy this rig! :)
 
 # ~ Tutorial ⬇️ ~
 https://www.youtube.com/watch?v=m8utSty_X3M
+<img width="1920" height="1080" alt="Thumbnail" src="https://github.com/user-attachments/assets/60f885aa-7a62-4344-83b1-6bdb18f76109" />
+
 
 # ~ Thumbnail made from my reworked model! ⬇️ ~
 <img width="1572" height="888" alt="Screenshot_2" src="https://github.com/user-attachments/assets/cbcb0bf0-3b02-4053-a7ed-8a4eda2447f2" />
