@@ -15,7 +15,7 @@ allowed to use this in your own games
 - You may not use it for A.I training, A.I creation, or NFT's.
 - You must credit 0atlas001yt and The Shiftworks Team for the model usage.
 
-### I may revoke your permission of using this model if either of these set rules.
+### I may revoke your permission of using this model if either of these set rules are broken.
 ### If anymore problems occur past this, I, 0atlas001yt, may have the ShiftWorks team involved.
 
 =====
